@@ -1,0 +1,11 @@
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.AssemblyInfoInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.AssemblyInfo.cs
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.csproj.CoreCompileInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\bin\Debug\net9.0\SwanLearn.Domain.deps.json
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\bin\Debug\net9.0\SwanLearn.Domain.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\bin\Debug\net9.0\SwanLearn.Domain.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\refint\SwanLearn.Domain.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\SwanLearn.Domain.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Domain\obj\Debug\net9.0\ref\SwanLearn.Domain.dll

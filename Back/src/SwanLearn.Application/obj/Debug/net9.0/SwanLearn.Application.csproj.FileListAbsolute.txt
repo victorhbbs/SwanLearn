@@ -1,0 +1,17 @@
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Application.deps.json
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Application.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Application.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Domain.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Persistence.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Domain.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\bin\Debug\net9.0\SwanLearn.Persistence.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.csproj.AssemblyReference.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.AssemblyInfoInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.AssemblyInfo.cs
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.csproj.CoreCompileInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLear.54A9CF3A.Up2Date
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\refint\SwanLearn.Application.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\SwanLearn.Application.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Application\obj\Debug\net9.0\ref\SwanLearn.Application.dll

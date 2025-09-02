@@ -1,0 +1,17 @@
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.csproj.AssemblyReference.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.AssemblyInfoInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.AssemblyInfo.cs
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.csproj.CoreCompileInputs.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Persistence.deps.json
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Persistence.runtimeconfig.json
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Persistence.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Persistence.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Domain.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\bin\Debug\net9.0\SwanLearn.Domain.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLear.5C57E8A5.Up2Date
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\refint\SwanLearn.Persistence.dll
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.pdb
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\SwanLearn.Persistence.genruntimeconfig.cache
+E:\Programação\SwanLearn\Back\src\SwanLearn.Persistence\obj\Debug\net9.0\ref\SwanLearn.Persistence.dll

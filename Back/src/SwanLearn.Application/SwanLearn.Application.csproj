@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SwanLearn.Domain\SwanLearn.Domain.csproj" />
+    <ProjectReference Include="..\SwanLearn.Persistence\SwanLearn.Persistence.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SwanLearn.Application</AssemblyName>
+    <RootNamespace>SwanLearn.Application</RootNamespace>
+  </PropertyGroup>
+
+</Project>
